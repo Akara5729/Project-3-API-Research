@@ -1,0 +1,32 @@
+# Environment variables
+.env
+temp_uploads/
+API-Research/
+PDF-AI-MATCHING/
+
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Results
+results/*.json
+
+# Test files (optional - uncomment if you don't want to commit test PDFs)
+# test_files/*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
